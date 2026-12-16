@@ -1,0 +1,18 @@
+{
+    "s01" : 
+     { 
+        "name" : "Preet", 
+        "age" : "23", 
+        "work" : "IT Professional",
+        "qualification" : "BSC CS ", 
+        "contact": "8307766827"
+     }, 
+     "s02" : 
+     { 
+        "name" : "Priyanshu", 
+        "age" : "22", 
+        "work": "Work permit",
+        "qualification" : "BA", 
+        "contact" : "8059352453"
+     }
+}
